@@ -1,7 +1,5 @@
 # Particle-Swarm-Optimization-based-clustering-with-Secured-Ant-Colony-Optimization-in-WSNs
 
-# PSO-SACO: PSO-based Clustering with Secured ACO Routing for WSNs
-
 Reference implementation of the **PSO-ACO-ECC-IDS** framework described in the manuscript
 *"PSO–SACO – Particle Swarm Optimization based clustering with Secured Ant Colony Optimization Routing in WSNs"*
 (A. Nunna, B. S. Venkat, D. M. K. Reddy, S. K. SVN, Vellore Institute of Technology).
